@@ -1,0 +1,25 @@
+# Requirements for AI Navigation Assistant
+# Install with: pip install -r requirements.txt
+
+# Core CV library
+opencv-python>=4.8.0
+
+# YOLOv8 by Ultralytics
+ultralytics>=8.0.0
+
+# Offline text-to-speech engine
+pyttsx3>=2.90
+
+# NumPy (usually installed with OpenCV, listed for completeness)
+numpy>=1.24.0
+
+# Arvos open-source sensor streaming dependencies
+arvos-sdk>=1.0.0
+qrcode>=8.2
+websockets>=16.0
+
+# Web backend (React frontend mode)
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
